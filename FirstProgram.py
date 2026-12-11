@@ -1,7 +1,5 @@
-name = "Tanishq Vishwakarma"
-age = 20
-course = "B.tech CSE"
+name = input("name : ")
+age = int(input("age : "))
+price = float(input("price : "))
 
-age2 = age
-
-print(age2)
+print("my name is ", name , "I am ", age , "years old" )
