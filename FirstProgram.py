@@ -1,3 +1,4 @@
+
 light = input("Light is : ")
 if (light == "red"):
     print("Stop")
@@ -7,3 +8,4 @@ elif (light == "green"):
     print("Go")
 else:
     print("Light is Broken")    
+
