@@ -1,10 +1,3 @@
-marks = input("marks : ")
-marks = int(marks)
-if(marks >= 90):
-    print("A")
-elif(marks >= 80 and marks < 90):
-    print("B")
-elif(marks >= 70 and marks < 80):
-    print("C")
-else:
-    print("D")            
+sal = float(input("salary : "))
+tax = sal*(0.1,0.2) [sal>50000]
+print(tax)
